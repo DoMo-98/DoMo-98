@@ -8,10 +8,10 @@ Software Engineer with a strong background in microservices and infrastructure. 
 
 | Project | Description | Technologies |
 | :--- | :--- | :--- |
+| [**dl-playground**](https://github.com/DoMo-98/dl-playground) | Interactive deep learning playground focused on visual explanations, hands-on experimentation, and intuition-building around neural network mechanics and memory architectures. | React, TypeScript, Vite, PyTorch |
 | [**imdb50k-sentiment-transformer**](https://github.com/DoMo-98/imdb50k-sentiment-transformer) | Custom Transformer architecture for sentiment analysis on IMDb movie reviews. Includes a detailed 6-week research diary and containerized FastAPI serving. | TensorFlow, FastAPI, Docker |
 | [**chess-llm-lab**](https://github.com/DoMo-98/chess-llm-lab) | Interactive chess sandbox to play against LLMs and review the explanation behind each move. | Angular, FastAPI, Docker |
 | [**chatBOT-GPT**](https://github.com/DoMo-98/chatBOT-GPT) | Integration of OpenAI API into a Telegram bot, focusing on deployment and containerization. | Python, Docker, Azure VM |
-| [**dl-playground**](https://github.com/DoMo-98/dl-playground) | Personal laboratory for replicating and analyzing neural network architectures to build intuition on model internals. | PyTorch, NumPy, uv |
 
 ### Technical Stack
 
